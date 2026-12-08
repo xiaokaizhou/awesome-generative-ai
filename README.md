@@ -303,6 +303,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 - [Poe](https://poe.com/) - Poe gives access to a variety of bots.
 - [GPT Builder](https://chatgpt.com/gpts/editor) - Assistant for creating GPT-based assistants.
+- [NicheRadar](https://nicheradar.lumorb.com/reports/b2b-saas-niches-2026?utm_source=github&utm_medium=directory&utm_campaign=nr11_mcp_awesome&utm_content=steven2358_genai) - AI B2B/SaaS blue-ocean demand, competitor churn-gap & ICP brief intelligence with OpenAPI/MCP contracts.
 
 ## Image
 
